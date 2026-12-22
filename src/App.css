@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Share+Tech+Mono&display=swap');
+
+:root {
+  --bg-deep: #050a12;
+  --bg-panel: #081220;
+  --cyan: #00e5ff;
+  --cyan-dim: rgba(0, 229, 255, 0.25);
+  --amber: #ff9e00;
+  --amber-dim: rgba(255, 158, 0, 0.35);
+  --text-main: #eef7ff;
+  --text-muted: #8aa2b8;
+  --border-subtle: rgba(0, 229, 255, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  font-family: 'Share Tech Mono', monospace;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+
+/* Fondo con grilla técnica sutil */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image:
+    linear-gradient(rgba(0, 229, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Barra superior HUD */
+.hud-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 2rem;
+  background: rgba(5, 10, 18, 0.92);
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hud-badge {
+  color: var(--cyan);
+  border: 1px solid var(--cyan-dim);
+  padding: 0.25rem 0.65rem;
+}
+
+.hud-nav-center {
+  display: flex;
+  gap: 1.5rem;
+  color: var(--text-muted);
+}
+
+.hud-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #39ff88;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #39ff88;
+  box-shadow: 0 0 8px #39ff88;
+}
+
+/* Contenedor principal */
+.main-container {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 2rem;
+  flex: 1;
+}
+
+/* Hero centrado */
+.hero {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 3.5rem;
+}
+
+.hero-kicker {
+  color: var(--amber);
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  margin-bottom: 0.9rem;
+}
+
+.hero-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.3rem);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.15;
+  margin-bottom: 1.1rem;
+  text-transform: uppercase;
+}
+
+.hero-title .highlight {
+  color: var(--cyan);
+  text-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+}
+
+.pixel-accent {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: var(--amber);
+  margin-left: 8px;
+  vertical-align: top;
+}
+
+.hero-subtitle {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 0.75rem 1.6rem;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.btn-primary {
+  background-color: var(--cyan);
+  color: #031018;
+  font-weight: bold;
+  border: 1px solid var(--cyan);
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: #5cf0ff;
+  box-shadow: 0 0 24px rgba(0, 229, 255, 0.5);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--text-main);
+  border: 1px solid var(--amber-dim);
+}
+
+.btn-secondary:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+/* Sección del mapa */
+.display-section {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.display-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.section-tag {
+  color: var(--amber);
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.3rem;
+}
+
+.section-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+}
+
+.display-badges {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.badge-cyan {
+  font-size: 0.75rem;
+  color: var(--cyan);
+  border: 1px solid var(--cyan-dim);
+  padding: 0.3rem 0.7rem;
+  background: rgba(0, 229, 255, 0.06);
+}
+
+.badge-amber {
+  font-size: 0.75rem;
+  color: var(--amber);
+  border: 1px solid var(--amber-dim);
+  padding: 0.3rem 0.7rem;
+  background: rgba(255, 158, 0, 0.08);
+}
+
+/* Marco táctico con esquinas */
+.hud-frame {
+  position: relative;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  padding: 1rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+.corner {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+}
+
+.top-left {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--cyan);
+  border-left: 2px solid var(--cyan);
+}
+
+.top-right {
+  top: -1px;
+  right: -1px;
+  border-top: 2px solid var(--amber);
+  border-right: 2px solid var(--amber);
+}
+
+.bottom-left {
+  bottom: -1px;
+  left: -1px;
+  border-bottom: 2px solid var(--cyan);
+  border-left: 2px solid var(--cyan);
+}
+
+.bottom-right {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--cyan);
+  border-right: 2px solid var(--cyan);
+}
+
+.frame-topbar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  color: var(--cyan);
+  letter-spacing: 0.14em;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(0, 229, 255, 0.12);
+}
+
+.map-wrapper {
+  width: 100%;
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  overflow: hidden;
+  background: #02050a;
+}
+
+/* Filtro sutil para integrar el mapa con la estética oscura */
+.map-wrapper iframe {
+  display: block;
+  width: 100%;
+  filter: invert(90%) hue-rotate(180deg) contrast(95%);
+}
+
+/* Footer */
+.hud-footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(0, 229, 255, 0.12);
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+}
